@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="knowledge-graph-stroke" x1="9.5" y1="26" x2="26.5" y2="10" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#79C2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 10.2 10.2 25.8M18 10.2l7.8 15.6M10.2 25.8h15.6" stroke="url(#knowledge-graph-stroke)" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="18" cy="10.2" r="3.4" fill="url(#knowledge-graph-stroke)"/>
+  <circle cx="10.2" cy="25.8" r="3.4" fill="#79C2FF"/>
+  <circle cx="25.8" cy="25.8" r="3.4" fill="#4A65E8"/>
+</svg>

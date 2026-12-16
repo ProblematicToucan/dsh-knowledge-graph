@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Knowledge graph",
+    "description": "Store and browse a per-workspace exploration graph of goals, intents, facts, findings, and hints. Agents record, search, link, update, and delete nodes through knowledge tools, and the left sidebar Knowledge page lists and draws the graph, filters it, and edits nodes and connections. Data is stored in this DSH home per workspace and survives restarts; nothing is sent elsewhere. Deleting a node also removes its connections. The plugin does not add automatic prompt recall, extraction, or an autonomous exploration loop."
+  }
+}

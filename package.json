@@ -1,0 +1,49 @@
+{
+  "name": "@local/knowledge-graph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Store and browse a per-workspace knowledge graph with agent tools and a sidebar page.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ProblematicToucan/dsh-knowledge-graph.git"
+  },
+  "homepage": "https://github.com/ProblematicToucan/dsh-knowledge-graph#readme",
+  "bugs": {
+    "url": "https://github.com/ProblematicToucan/dsh-knowledge-graph/issues"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "test",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}
