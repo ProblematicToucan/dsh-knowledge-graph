@@ -1,5 +1,9 @@
 # Knowledge graph
 
+[![powered by dsh](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH version](https://img.shields.io/badge/DSH-%5E0.3.0--rc.2-4D6BFE?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
+[![Node.js](https://img.shields.io/badge/Node.js-24-5FA04E?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+
 Adds a **Knowledge** entry to the left sidebar and a per-workspace exploration graph that agents can read and write with tools.
 
 ## Requirements and install
@@ -96,5 +100,3 @@ node --test
 ```
 
 The suite covers the pure graph operations and validation, the JSON store (including serialized concurrent mutations, a failed mutation leaving the file untouched, and corrupt data), the Host composition and all six tools against a fake ctx without a `connection` service, the browser routes, and the browser bundle’s slot and locale registrations. Browser rendering, keyboard behavior, and the live Host round trip are verified manually.
-
-[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
